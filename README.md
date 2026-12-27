@@ -1,60 +1,55 @@
 # Yuki Desktop 🌸
 
-Asistente personal de escritorio con IA para **Windows 11 (x64)**. Yuki está diseñado para combinar conversación, proveedores configurables, personalidad, herramientas e integraciones.
+Asistente personal de escritorio con IA para **Windows 11 (x64)**. Yuki combina conversación, proveedores configurables, personalidad, herramientas, integraciones y avatares.
 
 ## Descargar la versión actual
 
-**Versión pública más reciente: [v0.2.0-stable.4 — Windows 11](https://github.com/SiliusJM/yuki-desktop/releases/tag/v0.2.0-stable.4).**
+**Versión pública más reciente: [v1.0.0 — Windows 11](https://github.com/SiliusJM/yuki-desktop/releases/tag/v1.0.0).**
 
-La instalación del EXE y el primer arranque se aceptaron en una cuenta de pruebas aislada de Windows (YukiTest). **Esto no constituye aceptación funcional completa** de voz, micrófono, RVC, avatar ni actualizaciones automáticas.
+Para una instalación normal solo necesitas descargar el instalador EXE de la release. Las fuentes correspondientes de FFmpeg se ofrecen como asset separado en la misma página.
 
-### Archivos necesarios
+### Archivos de la release
 
-Descarga desde los **Assets** de ese Release:
+- [Instalador Windows x64 — `yuki-1.0.0-windows-x64.exe`](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.0/yuki-1.0.0-windows-x64.exe)
+- [Fuentes de FFmpeg — `yuki-1.0.0-ffmpeg-sources.tar.gz`](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.0/yuki-1.0.0-ffmpeg-sources.tar.gz)
+- [Documentación en español — `yuki-1.0.0-windows-documentation-es.zip`](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.0/yuki-1.0.0-windows-documentation-es.zip)
+- [Sumas SHA-256 — `sha256sums.txt`](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.0/sha256sums.txt)
 
-- [Instalador Windows — `Yuki.Setup.0.2.0-stable.4.exe`](https://github.com/SiliusJM/yuki-desktop/releases/download/v0.2.0-stable.4/Yuki.Setup.0.2.0-stable.4.exe)
-- `Yuki.Offline.Voice.0.2.0-stable.4.zip.part001`, `.part002` y `.part003` (las tres partes)
-- [`Reconstruct-Offline-Voice.ps1`](https://github.com/SiliusJM/yuki-desktop/releases/download/v0.2.0-stable.4/Reconstruct-Offline-Voice.ps1)
-- [`INSTALLATION-ES.md`](https://github.com/SiliusJM/yuki-desktop/releases/download/v0.2.0-stable.4/INSTALLATION-ES.md) (instrucciones detalladas)
-- [`SHA256SUMS.txt`](https://github.com/SiliusJM/yuki-desktop/releases/download/v0.2.0-stable.4/SHA256SUMS.txt) (sumas de integridad)
-- [`LICENSES-VOICE-ES.txt`](https://github.com/SiliusJM/yuki-desktop/releases/download/v0.2.0-stable.4/LICENSES-VOICE-ES.txt) (licencias y atribuciones)
+SHA-256 del instalador: `7ADD30EDE79DE30C2BF890AC357457B5FE5C7AB3BA4C96C39D31C1B357852AE5`
 
-**Importante:** el instalador exige el ZIP offline **completo**, no las partes por separado. Sigue `INSTALLATION-ES.md` para reconstruirlo con el helper, verificar su SHA-256 y dejarlo junto al EXE con su nombre original. **No ejecutes el instalador hasta completar esos pasos.** El helper acepta los nombres de descarga de GitHub, que sustituyen espacios por puntos.
+El instalador no está firmado con Authenticode, por lo que Windows puede mostrar advertencias de SmartScreen. No desactives Defender ni SmartScreen para instalarlo.
 
-SHA-256 del EXE: `A8EA0A6D79BEFBED18B45805C0180B44C385B6DA65D8A8B56EBC65CFE01186A8`
+## Primera ejecución
 
-SHA-256 del ZIP reconstruido: `EE8F436E6507C20A6EAACC4D35EE56AA6DB5595599900696A329355D59BF9A41`
+El asistente de primera ejecución guía la selección del proveedor, la configuración inicial y las descargas opcionales de voz. Las credenciales de servicios externos son propias del usuario y no se incluyen en la distribución.
 
-No descargues paquetes o modelos desde fuentes no verificadas. El instalador **no está firmado digitalmente**; Windows puede mostrar advertencias de SmartScreen. No desactives Defender ni SmartScreen para instalarlo.
+La captura aprobada del asistente se encuentra en la documentación de la release. Las demás capturas preparadas no forman parte de esta publicación.
 
-## Configuración inicial
+## Actualizaciones y componentes
 
-1. Abre Yuki y selecciona un proveedor/modelo en **IA y modelos**. Los servicios externos pueden requerir una cuenta y credenciales propias.
-2. Configura las integraciones y sus permisos según necesites.
-3. Consulta **Más ajustes → Soporte y diagnósticos** para ver el estado local. Un estado local saludable no prueba por sí solo que un proveedor remoto funcione.
-4. Mantén las credenciales y modelos personales fuera de reportes públicos.
+Yuki utiliza actualizaciones manuales. Un usuario nuevo puede instalar directamente la última versión disponible y un usuario existente puede actualizar directamente a una versión compatible sin instalar versiones intermedias.
 
-## Alcance comprobado y limitaciones
+La aplicación conserva la memoria, sesiones, personalidad, credenciales protegidas, configuración, avatares, modelos RVC y componentes de voz verificados. Los componentes que coinciden con los manifiestos de integridad y compatibilidad se reutilizan. Solo se descargan componentes faltantes, incompatibles, corruptos o modificados.
 
-| Área | Estado para v0.2.0-stable.4 |
-| --- | --- |
-| Instalación Windows por usuario | **PASS** en cuenta de pruebas aislada |
-| Arranque, pantalla inicial y diagnósticos | **PASS** de apertura/navegación básica |
-| Chat con proveedores externos | Requiere configuración; no cubierto por esta aceptación |
-| Voz offline, Pocket TTS, Moonshine, Smart Turn, VAD y RVC | Runtime/modelos incluidos según notas; **funcionamiento integral no aceptado** |
-| Actualización incremental automática | **No verificada** |
-| Casilla «Abrir notas de versión» del instalador | Se reportó que no abrió la página esperada; pendiente de diagnóstico |
-| Firma digital | Instalador sin firma |
+No se habilitan actualizaciones automáticas públicas.
 
-No se incluyen modelos privados de voz RVC (`.pth`/`.index`), ni se autoriza redistribuir voces de terceros sin sus derechos correspondientes. Consulta los avisos adjuntos.
+## Compatibilidad de voz y RVC
+
+La distribución incluye los componentes de voz verificados descritos en los avisos y manifiestos. Los modelos RVC personales no se redistribuyen. El usuario puede importar recursos legítimamente obtenidos mediante los importadores locales.
+
+## Limitaciones conocidas
+
+- Windows x64 es la plataforma soportada para esta release.
+- La configuración de proveedores externos requiere cuentas y credenciales propias.
+- La instalación no tiene firma Authenticode.
+- Las descargas opcionales de voz dependen de los recursos que el usuario elija aportar y de sus derechos de uso.
+- No se incluyen recursos de terceros cuya autorización no está acreditada.
+
+Consulta `installation-es.md`, `release-notes-es.md`, `voice-notices-es.md` y `third-party-notices.txt` dentro del asset de documentación.
 
 ## Otras versiones e incidencias
 
-El [Release preliminar v0.1.0-pre.1](https://github.com/SiliusJM/yuki-desktop/releases/tag/v0.1.0-pre.1) continúa disponible como archivo histórico; no representa la versión recomendada actual.
-
-Reporta defectos en [GitHub Issues](https://github.com/SiliusJM/yuki-desktop/issues), indicando la versión, Windows y pasos de reproducción, **sin claves API, tokens, capturas sensibles, registros personales o credenciales**.
-
-El [PR #1](https://github.com/SiliusJM/yuki-desktop/pull/1) conserva un **archivo histórico H19 de incidencias YF-01 a YF-41**. Sus estados corresponden a un candidato anterior y **no describen necesariamente la versión publicada**. No se consideran 41 problemas actuales verificados automáticamente.
+Las releases históricas permanecen disponibles como archivo. Reporta defectos en [GitHub Issues](https://github.com/SiliusJM/yuki-desktop/issues), indicando la versión, Windows y pasos de reproducción, sin claves API, tokens, capturas sensibles, registros personales o credenciales.
 
 ## Desinstalación
 
