@@ -25,6 +25,18 @@ El asistente de primera ejecución guía la selección del proveedor, la configu
 
 La captura aprobada del asistente se encuentra en la documentación de la release. Las demás capturas preparadas no forman parte de esta publicación.
 
+Las capturas de la interfaz se incluyen en este repositorio:
+
+| Vista | Captura |
+| --- | --- |
+| Chat de Yuki | ![Chat de Yuki](assets/chat-yuki.png) |
+| Proveedores de IA | ![Proveedores de IA](assets/proveedores-ia.png) |
+| Integraciones de Google | ![Integraciones de Google](assets/integraciones-google.png) |
+| Avatar 2D | ![Avatar 2D](assets/avatar-2d.png) |
+| Avatar VRM | ![Avatar VRM](assets/avatar-vrm.png) |
+
+La captura de primera ejecución aprobada se encuentra en la documentación de la release.
+
 ## Actualizaciones y componentes
 
 Yuki utiliza actualizaciones manuales. Un usuario nuevo puede instalar directamente la última versión disponible y un usuario existente puede actualizar directamente a una versión compatible sin instalar versiones intermedias.
