@@ -2,97 +2,58 @@
 
 # Yuki Desktop
 
-Asistente personal de escritorio con IA para **Windows 11 (x64)**. Yuki combina conversación, proveedores configurables, personalidad, herramientas, integraciones y avatares.
+Yuki es un asistente personal de escritorio con IA para **Windows 11 x64**. Puedes conversar por texto o por voz, elegir tu proveedor de IA y personalizar a Yuki con una personalidad y un avatar propios.
 
-## Descargar Yuki 1.0.1
+**[Descargar Yuki Desktop 1.0.1 para Windows](https://github.com/SiliusJM/yuki-desktop/releases/tag/v1.0.1)**
 
-Descarga el instalador, la documentación en español y las sumas de comprobación desde [GitHub Releases](https://github.com/SiliusJM/yuki-desktop/releases). Las fuentes correspondientes de FFmpeg se ofrecen en la misma publicación. Yuki se distribuye gratuitamente para Windows 11 x64.
-
-Verifica el instalador con `sha256sums.txt` antes de abrirlo. El instalador carece de firma Authenticode. Respeta las políticas de seguridad de Windows.
-
-- [sha256sums.txt](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/sha256sums.txt)
-- [yuki-1.0.1-ffmpeg-sources.tar.gz](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/yuki-1.0.1-ffmpeg-sources.tar.gz)
-- [yuki-1.0.1-windows-documentation-es.zip](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/yuki-1.0.1-windows-documentation-es.zip)
-- [yuki-1.0.1-windows-x64.exe](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/yuki-1.0.1-windows-x64.exe)
+Yuki se distribuye gratuitamente. Los proveedores externos pueden cobrar por el uso de sus modelos, según tu cuenta y su plan.
 
 ## Qué puedes hacer con Yuki
 
-- Conversa por escrito o por voz en español, inglés y japonés. Configura tu proveedor de IA.
-- Organiza tu asistente con perfiles, sesiones, herramientas e integraciones compatibles.
-- Personaliza la ventana y usa un avatar 2D o VRM con tus propios recursos.
+- **Conversar por texto o por voz.** Elige tu proveedor para el chat y prepara la voz local en español, inglés o japonés.
+- **Dar vida a tu asistente.** Usa tus propios recursos para configurar un avatar 2D con capas y articulaciones o importar un personaje 3D compatible con VRM.
+- **Personalizar su voz y personalidad.** Ajusta sus preferencias de conversación y usa perfiles RVC con procesamiento en CPU o NVIDIA CUDA.
+- **Organizar tu día.** Trabaja con sesiones y herramientas de escritorio y conecta integraciones compatibles, como Google Tasks, con tu propia cuenta y los permisos correspondientes.
 
-## Novedades de 1.0.1
+Consulta las novedades de esta versión y las condiciones de las mediciones de voz. [Historial de cambios](CHANGELOG.md) · [Rendimiento observado](docs/PERFORMANCE.md)
 
-- Arranque de voz más fiable, preparación de RVC en paralelo y elección de CPU o NVIDIA CUDA.
-- Perfiles de proveedor con prioridad explícita y reinicio con recuperación de borrador.
-- Mejoras del editor de Avatar 2D, importación VRM, tablas del chat y marca Sakura.
+## Requisitos e instalación
 
-Consulta el [historial de cambios](CHANGELOG.md) y la [comparativa de rendimiento](docs/PERFORMANCE.md). La versión anterior se conserva en [v1.0.0](https://github.com/SiliusJM/yuki-desktop/releases/tag/v1.0.0).
+Necesitas **Windows 11 x64**. El espacio requerido aumenta según los componentes de voz y recursos que decidas preparar. RVC con NVIDIA CUDA requiere una GPU y un controlador compatibles, además de VRAM suficiente para el perfil elegido. [Compatibilidad y requisitos CUDA](docs/yuki-1.0.1-cuda-es.md)
 
-## Rendimiento observado en el desarrollo
+1. Descarga el instalador y verifica su SHA-256 con el archivo de sumas. El instalador carece de firma Authenticode. Respeta las políticas de seguridad de tu equipo. [Instalador](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/yuki-1.0.1-windows-x64.exe) · [Sumas de comprobación](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/sha256sums.txt)
+2. Ejecuta el instalador y abre Yuki desde **Inicio**.
+3. Sigue el asistente inicial para configurar el proveedor. Puedes omitir la preparación de voz y hacerla más adelante desde **Ajustes → Voz de Yuki**.
 
-| Operación | Antes | Evaluación final | Reducción |
-| --- | ---: | ---: | ---: |
-| Activación del micrófono | 110 s | 12 s | 89,1 % |
-| Primera respuesta audible | 20 s | 8 s | 60 % |
-| Preparación RVC nuevo | 45 s | 22 s | 51,1 % |
-| Preparación RVC guardado | 28 s | 15 s | 46,4 % |
+Para actualizar desde 1.0.0, respalda el perfil, cierra Yuki y ejecuta el instalador con el mismo usuario y destino. En el recorrido verificado 1.0.0 → 1.0.1 se conservaron los datos del perfil. Yuki reutiliza componentes de voz que coinciden con los manifiestos de integridad y compatibilidad. Las actualizaciones son manuales y la migración desde stable.4 sigue sin verificarse. [Guía de instalación en español](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/yuki-1.0.1-windows-documentation-es.zip) · [Versión 1.0.0](https://github.com/SiliusJM/yuki-desktop/releases/tag/v1.0.0)
 
-Son mediciones humanas en distintas etapas del desarrollo. La evaluación final usó una RTX 5060 con RVC ya preparado al pedir el micrófono. Las condiciones, la caché y las medidas técnicas están en [Rendimiento](docs/PERFORMANCE.md).
+## Proveedores e integraciones
 
-## Requisitos, instalación y privacidad
+Puedes guardar perfiles de proveedor y elegir su orden de uso. Entre las opciones se incluyen proveedores configurables y endpoints compatibles como OmniRoute. Los modelos disponibles dependen del servicio que elijas. Las integraciones y los proveedores remotos requieren cuentas, credenciales y permisos propios.
 
-Usa Windows 11 x64. Comprueba la suma y ejecuta el instalador. Para actualizar desde 1.0.0, respalda el perfil, cierra Yuki y usa el mismo usuario y destino. Si omites la voz en el asistente, puedes prepararla después desde **Ajustes → Voz de Yuki**. La voz funciona localmente. El chat y las integraciones remotas envían al servicio elegido los datos necesarios para la solicitud.
+## Voz y avatares
 
-## Primera ejecución
+Yuki prepara bajo demanda el reconocimiento de voz local con Moonshine y la síntesis con Pocket TTS. RVC es opcional y admite CPU o la edición NVIDIA con PyTorch 2.10.0 y CUDA 12.8. Las RTX 20, 30, 40 y 50 tienen cobertura técnica. La validación física publicada se realizó con una RTX 5060. El rendimiento depende del equipo y del modelo, y en CPU algunos perfiles RVC generan audio más lentamente de lo que se reproduce.
 
-El asistente de primera ejecución guía la selección del proveedor, la configuración inicial y las descargas opcionales de voz. Las credenciales de servicios externos son propias del usuario y no se incluyen en la distribución.
+Usa modelos RVC y avatares que tengas derecho a utilizar. Los recursos personales no se incluyen en la descarga. La compatibilidad VRM depende del modelo. [Guía de CUDA y RVC](docs/yuki-1.0.1-cuda-es.md)
 
-Las capturas de la interfaz se incluyen en este repositorio:
+## Privacidad y seguridad
 
-| Vista | Captura |
-| --- | --- |
-| Chat de Yuki | ![Chat de Yuki](assets/chat-yuki.png) |
-| Proveedores de IA | ![Proveedores de IA](assets/proveedores-ia.png) |
-| Integraciones de Google | ![Integraciones de Google](assets/integraciones-google.png) |
-| Avatar 2D | ![Avatar 2D](assets/avatar-2d.png) |
-| Avatar VRM | ![Avatar VRM](assets/avatar-vrm.png) |
-
-## Actualizaciones y componentes
-
-Yuki utiliza actualizaciones manuales. Un usuario nuevo puede instalar directamente la última versión disponible y un usuario existente puede actualizar directamente a una versión compatible sin instalar versiones intermedias.
-
-La aplicación conserva la memoria, sesiones, personalidad, credenciales protegidas, configuración, avatares, modelos RVC y componentes de voz verificados. Los componentes que coinciden con los manifiestos de integridad y compatibilidad se reutilizan. Solo se descargan componentes faltantes, incompatibles, corruptos o modificados.
-
-No se habilitan actualizaciones automáticas públicas.
-
-## Compatibilidad de voz y RVC
-
-El instalador es ligero. La voz en español, inglés y japonés se prepara bajo demanda. RVC admite CPU y la edición opcional PyTorch 2.10.0 + CUDA 12.8. Hay cobertura técnica para RTX 20, 30, 40 y 50 y validación física con RTX 5060. Consulta la [guía de CUDA](docs/yuki-1.0.1-cuda-es.md). Los modelos RVC personales no se redistribuyen. El usuario puede importar recursos legítimamente obtenidos mediante los importadores locales.
+El reconocimiento y la síntesis de voz se ejecutan localmente. El chat con modelos remotos y las integraciones transmiten al servicio configurado los datos necesarios para procesar la solicitud. La distribución excluye las credenciales y los recursos personales. Conserva un respaldo de tu perfil antes de actualizar o desinstalar.
 
 ## Limitaciones conocidas
 
-- Windows x64 es la plataforma soportada para esta release.
-- La configuración de proveedores externos requiere cuentas y credenciales propias.
-- La instalación no tiene firma Authenticode.
-- Las descargas opcionales de voz dependen de los recursos que el usuario elija aportar y de sus derechos de uso.
-- No se incluyen recursos de terceros cuya autorización no está acreditada.
+- La distribución está destinada a Windows 11 x64. El instalador carece de firma Authenticode.
+- Las actualizaciones automáticas permanecen desactivadas. La modalidad incremental está diferida.
+- La preparación de la voz puede requerir descargas opcionales. Los tiempos varían según el almacenamiento, el modelo, la caché, el controlador y el proveedor.
+- Los accesos anclados anteriormente pueden conservar un icono en caché.
 
-Consulta `installation-es.md`, `release-notes-es.md`, `voice-notices-es.md` y `third-party-notices.txt` dentro del asset de documentación.
+Para quitar Yuki, usa **Configuración de Windows → Aplicaciones → Aplicaciones instaladas → Yuki → Desinstalar**.
 
-## Recursos y soporte
+## Recursos, licencias y soporte
 
-- [Guías de instalación, voz y licencias](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/yuki-1.0.1-windows-documentation-es.zip)
-- [Canal de YouTube del proyecto](https://www.youtube.com/channel/UCHdZLPRE5LOw4vgCqo_4QkA/join)
+El kit en español incluye `installation-es.md`, `release-notes-es.md`, `voice-notices-es.md` y `third-party-notices.txt`. Los avisos reconocen el trabajo de los proyectos y contribuidores que hacen posible Yuki. [Kit de documentación y avisos](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/yuki-1.0.1-windows-documentation-es.zip) · [Fuentes correspondientes de FFmpeg](https://github.com/SiliusJM/yuki-desktop/releases/download/v1.0.1/yuki-1.0.1-ffmpeg-sources.tar.gz)
 
-## Otras versiones e incidencias
+Las versiones históricas están disponibles en Releases. Si reportas un problema, indica tu versión de Yuki, la versión de Windows y los pasos para reproducirlo. Comparte solo evidencia sanitizada. [Historial de releases](https://github.com/SiliusJM/yuki-desktop/releases) · [GitHub Issues](https://github.com/SiliusJM/yuki-desktop/issues)
 
-Las releases históricas permanecen disponibles como archivo. Reporta defectos en [GitHub Issues](https://github.com/SiliusJM/yuki-desktop/issues), indicando la versión, Windows y pasos de reproducción, sin claves API, tokens, capturas sensibles, registros personales o credenciales.
-
-## Desinstalación
-
-Usa **Configuración de Windows → Aplicaciones → Aplicaciones instaladas → Yuki → Desinstalar**. Antes de actualizar o desinstalar, respalda los datos importantes.
-
-## Sobre este repositorio
-
-Este repositorio público contiene documentación y archivos de distribución. No debe alojar credenciales, datos personales, modelos privados ni artefactos internos del desarrollo.
+[Canal de YouTube de Silius Xix](https://www.youtube.com/@SiliusXix)
