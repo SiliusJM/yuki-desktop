@@ -38,7 +38,7 @@
 
 - Voz local opcional en español, inglés y japonés. Síntesis y reconocimiento siguen siendo funciones existentes. Se conservan los componentes compatibles y verificados y se comprueban los que falten durante el aprovisionamiento.
 - RVC admite FlatL2 hasta 256 MiB y el subconjunto IVFFlat documentado hasta 576 MiB. Los pesos y los archivos originales siguen siendo responsabilidad del usuario.
-- Runtime opcional PyTorch 2.10.0 + CUDA 12.8 para arquitecturas compatibles. RTX 20, 30, 40 y 50 contempladas. Prueba física con RTX 5060. [Cobertura CUDA](yuki-1.0.1-cuda-es.md)
+- Runtime opcional PyTorch 2.10.0 + CUDA 12.8 para arquitecturas compatibles. RTX 20, 30, 40 y 50 contempladas. Prueba física con RTX 5060. [Cobertura CUDA](docs/yuki-1.0.1-cuda-es.md)
 - Se mantiene la identidad de instalación de 1.0.0, el perfil dedicado, la protección de credenciales y la actualización manual por usuario.
 
 ### Limitaciones conocidas

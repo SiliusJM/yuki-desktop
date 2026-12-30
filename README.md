@@ -38,7 +38,7 @@ Consulta el [historial de cambios](CHANGELOG.md) y la [comparativa de rendimient
 | Preparación RVC nuevo | 45 s | 22 s | 51,1 % |
 | Preparación RVC guardado | 28 s | 15 s | 46,4 % |
 
-Son mediciones humanas en distintas etapas del desarrollo. la evaluación final usó una RTX 5060 con RVC ya preparado al pedir el micrófono. Las condiciones, la caché y las medidas técnicas están en [Rendimiento](docs/PERFORMANCE.md).
+Son mediciones humanas en distintas etapas del desarrollo. La evaluación final usó una RTX 5060 con RVC ya preparado al pedir el micrófono. Las condiciones, la caché y las medidas técnicas están en [Rendimiento](docs/PERFORMANCE.md).
 
 ## Requisitos, instalación y privacidad
 

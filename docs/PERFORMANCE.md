@@ -4,12 +4,12 @@
 
 | Operación | Antes | Evaluación final | Reducción observada | Procedencia de «Antes» |
 | --- | ---: | ---: | ---: | --- |
-| Activación del micrófono | 110 s | 12 s | 89,1 % | Medición física tras iniciar Windows, recogida en el diagnóstico la evaluación inicial |
+| Activación del micrófono | 110 s | 12 s | 89,1 % | Medición física tras iniciar Windows, recogida en el diagnóstico de la evaluación inicial |
 | Primera respuesta audible | 20 s | 8 s | 60 % | Cronometraje histórico aportado por el propietario para esta comparativa |
 | Preparación RVC nuevo | 45 s | 22 s | 51,1 % | Cronometraje histórico aportado por el propietario para esta comparativa |
 | Preparación RVC guardado | 28 s | 15 s | 46,4 % | Cronometraje histórico del propietario, recogido como referencia en la evaluación final |
 
-La columna la evaluación final procede de una sola aceptación humana. Pasaron el primer turno, el segundo turno, la reactivación y la escucha de RVC. Son observaciones de distintas etapas de desarrollo con variación de E/S, preparación y caché. No hubo un benchmark controlado entre los instaladores públicos 1.0.0 y 1.0.1. Las referencias de 20 y 45 s se publican como observaciones comunicadas, sin trazas sincronizadas que permitan reproducir su intervalo exacto.
+La columna «Evaluación final» procede de una sola aceptación humana. Pasaron el primer turno, el segundo turno, la reactivación y la escucha de RVC. Son observaciones de distintas etapas de desarrollo con variación de E/S, preparación y caché. No hubo un benchmark controlado entre los instaladores públicos 1.0.0 y 1.0.1. Las referencias de 20 y 45 s se publican como observaciones comunicadas, sin trazas sincronizadas que permitan reproducir su intervalo exacto.
 
 La aceptación usó Windows 11 x64, NVIDIA RTX 5060 con controlador 621.47 y PyTorch 2.10.0 + CUDA 12.8. Yuki se abrió unos 12 minutos después de reiniciar Windows. La primera solicitud PTT llegó unos 218 s después de abrir la aplicación, con RVC ya listo. Persistían archivos de caché del controlador. El ensayo no midió un primer turno con RVC completamente frío.
 
@@ -17,13 +17,13 @@ La aceptación usó Windows 11 x64, NVIDIA RTX 5060 con controlador 621.47 y PyT
 
 | Intervalo registrado | Tiempo | Origen |
 | --- | ---: | --- |
-| Solicitud de micrófono → captura armada | 7,129 s | Traza de la sesión humana la evaluación final |
-| Cierre de captura → señal de reproducción del navegador | 4,472 s | Traza de la sesión humana la evaluación final |
+| Solicitud de micrófono → captura armada | 7,129 s | Traza de la sesión humana de la evaluación final |
+| Cierre de captura → señal de reproducción del navegador | 4,472 s | Traza de la sesión humana de la evaluación final |
 | Reactivación → captura armada | 18 ms | Segundo turno de esa sesión |
-| Persistencia de perfil nuevo | 130 ms | Laboratorio de perfiles la evaluación final |
-| Perfil nuevo hasta READY | 18,025 s | Laboratorio de perfiles la evaluación final |
-| Recuperación de un perfil IVFFlat hasta READY | 14,282 s | Laboratorio de perfiles la evaluación final |
-| Primera previsualización | 5,806 s | Laboratorio de perfiles la evaluación final |
+| Persistencia de perfil nuevo | 130 ms | Laboratorio de perfiles de la evaluación final |
+| Perfil nuevo hasta READY | 18,025 s | Laboratorio de perfiles de la evaluación final |
+| Recuperación de un perfil IVFFlat hasta READY | 14,282 s | Laboratorio de perfiles de la evaluación final |
+| Primera previsualización | 5,806 s | Laboratorio de perfiles de la evaluación final |
 | Despacho al proveedor → primer texto | 3,353 s | Primer turno registrado |
 | Primer texto → reproducción | 385 ms | Resto del mismo primer turno |
 
