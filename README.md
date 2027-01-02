@@ -39,9 +39,15 @@ Importa tus propios modelos VRM, revisa la vista previa animada y elige qué per
 
 ### Personalización del avatar 2D
 
-![Editor de avatar 2D con perfiles, vista previa y controles de articulación, junto al personaje activo en el escritorio.](assets/avatar-2d.png)
+![Avatar 2D de Yuki junto al panel de personalización con vista previa, perfiles, capas y controles de articulaciones.](assets/showcase/yuki-avatar-2d-settings.png)
 
-Guarda perfiles para tu personaje y ajusta sus articulaciones y la intensidad del movimiento. Usa la vista previa para revisar los cambios antes de activar el avatar.
+Configura tus propios personajes 2D mediante perfiles personalizados, importación de imágenes, capas y articulaciones. Ajusta la intensidad de movimiento y visualiza los cambios antes de activar el avatar en el escritorio.
+
+### Avatar de escritorio — Controles y personalización visual
+
+![Avatar independiente de Yuki con burbuja de diálogo, menú contextual y controles de posición, animación, micrófono y presentación visual.](assets/showcase/yuki-desktop-avatar-controls.png)
+
+Personaliza la presencia de Yuki directamente en el escritorio, sin necesidad de mantener abierta la ventana principal. Ajusta el tamaño y la posición del avatar, su animación, la frecuencia de actualización, los controles del micrófono y la presentación de las respuestas. Accede rápidamente al chat y a los ajustes mediante su menú contextual.
 
 ### Proveedores y modelos de inteligencia artificial
 
@@ -51,9 +57,9 @@ Elige tus modelos, prueba la conexión y ordena los perfiles de respaldo. Puedes
 
 ### Integraciones y productividad personal
 
-![Panel de integraciones con la conexión de Google verificada y opciones para Google Tasks, comentarios de YouTube y perfiles de osu!.](assets/showcase/yuki-integrations.png)
+![Panel de integraciones de Yuki con conexión de Google verificada y opciones para Google Tasks y comentarios de YouTube, junto a un avatar de escritorio.](assets/showcase/yuki-productivity-integrations.png)
 
-Conecta Google para usar Calendar, Tasks, Drive y Sheets según los permisos concedidos. También puedes configurar la consulta en modo de solo lectura de comentarios de YouTube y perfiles de osu!.
+Amplía las capacidades de Yuki mediante integraciones con Google Calendar, Google Tasks, Drive y Sheets, según los permisos concedidos. También dispone de opciones de integración de solo lectura para comentarios de YouTube y perfiles de osu!.
 
 ### Síntesis y conversión de voz
 
