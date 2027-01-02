@@ -17,6 +17,62 @@ Yuki se distribuye gratuitamente. Los proveedores externos pueden cobrar por el 
 
 Consulta las novedades de esta versión y las condiciones de las mediciones de voz. [Historial de cambios](CHANGELOG.md) · [Rendimiento observado](docs/PERFORMANCE.md)
 
+## Yuki en acción
+
+### Conversación interactiva con Yuki
+
+![Chat de Yuki junto a un avatar 2D que muestra una respuesta en una burbuja y ofrece controles de micrófono y detención.](assets/showcase/yuki-conversation-2d.png)
+
+Conversa por texto o por voz desde el escritorio. El avatar 2D puede mostrar las respuestas en burbujas y ofrece controles rápidos para activar el micrófono o detener una respuesta.
+
+### Avatar 3D en el escritorio
+
+![Conversación en Yuki con un avatar tridimensional VRM activo junto a la ventana de chat.](assets/showcase/yuki-avatar-3d.png)
+
+Usa un personaje 3D compatible con VRM para que te acompañe en el escritorio mientras conversas con Yuki.
+
+### Biblioteca local de avatares VRM
+
+![Biblioteca de modelos VRM con una vista previa 3D y controles para encuadrar, importar y seleccionar el modelo.](assets/showcase/yuki-vrm-library.png)
+
+Importa tus propios modelos VRM, revisa la vista previa animada y elige qué personaje usar. Los modelos importados se guardan en tu dispositivo.
+
+### Personalización del avatar 2D
+
+![Editor de avatar 2D con perfiles, vista previa y controles de articulación, junto al personaje activo en el escritorio.](assets/avatar-2d.png)
+
+Guarda perfiles para tu personaje y ajusta sus articulaciones y la intensidad del movimiento. Usa la vista previa para revisar los cambios antes de activar el avatar.
+
+### Proveedores y modelos de inteligencia artificial
+
+![Ajustes de IA con un control para probar la conexión, OmniRoute como perfil principal y Groq como alternativa.](assets/showcase/yuki-ai-providers.png)
+
+Elige tus modelos, prueba la conexión y ordena los perfiles de respaldo. Puedes configurar servicios como OmniRoute y Groq. Yuki guarda las claves API en el almacén protegido de Windows.
+
+### Integraciones y productividad personal
+
+![Panel de integraciones con la conexión de Google verificada y opciones para Google Tasks, comentarios de YouTube y perfiles de osu!.](assets/showcase/yuki-integrations.png)
+
+Conecta Google para usar Calendar, Tasks, Drive y Sheets según los permisos concedidos. También puedes configurar la consulta en modo de solo lectura de comentarios de YouTube y perfiles de osu!.
+
+### Síntesis y conversión de voz
+
+![Ajustes de voz de Yuki con NVIDIA CUDA seleccionado como motor RVC y controles para preparar los modelos de voz.](assets/showcase/yuki-voice-settings.png)
+
+Prepara los modelos de síntesis local y selecciona un motor de conversión RVC. Puedes usar CPU o NVIDIA CUDA según el equipo y el perfil de voz.
+
+### Micrófono y dispositivos de audio
+
+![Ajustes de audio con selectores de idioma, micrófono y altavoces y botones de prueba local.](assets/showcase/yuki-audio-devices.png)
+
+Elige el idioma de la conversación por voz y los dispositivos de entrada y salida. El panel ofrece controles para probar el micrófono y los altavoces de forma local.
+
+### Personajes y personalidad
+
+![Panel de personajes con un campo de nombre, un botón para crear el personaje y un selector de personalidad.](assets/showcase/yuki-character-personality.png)
+
+Crea un personaje con su propio nombre e imagen y vincúlalo a una personalidad base o a un perfil personalizado para ajustar su estilo de conversación.
+
 ## Requisitos e instalación
 
 Necesitas **Windows 11 x64**. El espacio requerido aumenta según los componentes de voz y recursos que decidas preparar. RVC con NVIDIA CUDA requiere una GPU y un controlador compatibles, además de VRAM suficiente para el perfil elegido. [Compatibilidad y requisitos CUDA](docs/yuki-1.0.1-cuda-es.md)
